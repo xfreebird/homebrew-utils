@@ -66,8 +66,8 @@ jobs:
       - name: Install signed RPM from public repository
         run: |
           mkdir package-test
-          curl -fsSLo package-test/signing-key.asc https://esemnbun.md/packages/signing-key.asc
-          curl -fsSLo package-test/esemnbun.repo https://esemnbun.md/packages/esemnbun.repo
+          curl -fsSL --retry 5 --retry-all-errors -o package-test/signing-key.asc https://esemnbun.md/packages/signing-key.asc
+          curl -fsSL --retry 5 --retry-all-errors -o package-test/esemnbun.repo https://esemnbun.md/packages/esemnbun.repo
           fingerprint=$(gpg --show-keys --with-colons package-test/signing-key.asc | awk -F: '$1=="fpr" {print $10; exit}')
           test "$fingerprint" = F8075499A4B311BA30E53156E5622B86C8280D0B
           docker run --rm -v "$PWD/package-test:/package-test:ro" fedora:44 bash -ec '
