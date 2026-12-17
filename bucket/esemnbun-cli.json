@@ -6,7 +6,7 @@
   "architecture": {
     "64bit": {
       "url": "https://esemnbun.md/packages/downloads/v0.2.18/esemnbun-cli-0.2.18-windows-x64.zip",
-      "hash": "8b14a7b686f79745bdfd15e76e0234bbc56ac19486cef9809b3d90131d4a835d"
+      "hash": "a889ab4c0a9117a8edf1e997ebc0628ae63a5e2c5eeb4a30863a7b497cfdc72f"
     }
   },
   "bin": "esemnbun.exe",
