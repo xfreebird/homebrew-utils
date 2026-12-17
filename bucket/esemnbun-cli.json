@@ -1,12 +1,12 @@
 {
-  "version": "0.2.17",
+  "version": "0.2.18",
   "description": "eSemnBun signing CLI and local MCP server",
   "homepage": "https://esemnbun.md",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://esemnbun.md/packages/downloads/v0.2.17/esemnbun-cli-0.2.17-windows-x64.zip",
-      "hash": "b17a0fe37fcbceccb7efd83751530a1acff1fa0c12f4c136922f7c2b9045e60f"
+      "url": "https://esemnbun.md/packages/downloads/v0.2.18/esemnbun-cli-0.2.18-windows-x64.zip",
+      "hash": "8b14a7b686f79745bdfd15e76e0234bbc56ac19486cef9809b3d90131d4a835d"
     }
   },
   "bin": "esemnbun.exe",
