@@ -1,9 +1,9 @@
 class EsemnbunCli < Formula
   desc "Electronic ID signing and local MCP command-line tools"
   homepage "https://esemnbun.md"
-  url "https://esemnbun.md/packages/downloads/v0.2.18/esemnbun-0.2.18-macos-universal.tar.gz"
-  version "0.2.18"
-  sha256 "a0a48c39260c789589c96851fe719b505236a7700df979157cbcd7d2052267b1"
+  url "https://esemnbun.md/packages/downloads/v0.2.19/esemnbun-0.2.19-macos-universal.tar.gz"
+  version "0.2.19"
+  sha256 "6a555f7990588f678472b174490f5bf40d1932e64e6c1e0a8492327cc1cc9fba"
   license "MIT"
 
   depends_on :macos
