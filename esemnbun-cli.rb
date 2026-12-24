@@ -1,9 +1,9 @@
 class EsemnbunCli < Formula
-  desc "Electronic ID signing and local MCP command-line tools"
+  desc "Sign and verify documents with a Moldovan electronic ID card"
   homepage "https://esemnbun.md"
-  url "https://esemnbun.md/packages/downloads/v0.2.19/esemnbun-0.2.19-macos-universal.tar.gz"
-  version "0.2.19"
-  sha256 "6a555f7990588f678472b174490f5bf40d1932e64e6c1e0a8492327cc1cc9fba"
+  url "https://esemnbun.md/packages/downloads/v0.2.21/esemnbun-0.2.21-macos-universal.tar.gz"
+  version "0.2.21"
+  sha256 "bb58792e540a6761e0bd2076db3db07f59d9f553ab0a64607081a429066b4ee7"
   license "MIT"
 
   depends_on :macos
@@ -12,14 +12,15 @@ class EsemnbunCli < Formula
   end
 
   def install
-    bin.install "esemnbun", "esemnbun-mcp"
+    libexec.install "esemnbun"
+    libexec.install "MoldSign_MoldSignKit.bundle" if File.directory?("MoldSign_MoldSignKit.bundle")
+    bin.install_symlink libexec/"esemnbun"
   end
 
   def caveats
     <<~EOS
-      MCP runs over stdio: esemnbun-mcp --root documents=/absolute/path
-      Signing requires a compatible reader and card. Unattended signing is opt-in.
-      No background service is enabled by this formula.
+      Signing requires a compatible reader and card.
+      For MCP, enable the local server in the eSemnBun Mac app.
     EOS
   end
 

@@ -1,12 +1,12 @@
 {
-  "version": "0.2.19",
-  "description": "eSemnBun signing CLI and local MCP server",
+  "version": "0.2.21",
+  "description": "eSemnBun card reader CLI",
   "homepage": "https://esemnbun.md",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://esemnbun.md/packages/downloads/v0.2.19/esemnbun-cli-0.2.19-windows-x64.zip",
-      "hash": "62a701615a715bb257cfdc0e81781a9d2eddc0d3c08326eeec587fdabf3c4a88"
+      "url": "https://esemnbun.md/packages/downloads/v0.2.21/esemnbun-cli-0.2.21-windows-x64.zip",
+      "hash": "8fc646d55eeca2f4a5a18f1d0b47f8481b8567d7d1e029480f674b90bdede109"
     }
   },
   "bin": "esemnbun.exe",
