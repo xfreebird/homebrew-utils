@@ -2,13 +2,15 @@
 
 Existing utility formulae remain available in this tap.
 
+For MCP on macOS, Windows or Linux, [enable the local server in the eSemnBun desktop app](https://esemnbun.md/docs/integrations/mcp-agents/).
+
 ## eSemnBun on macOS
 
 ```sh
 brew install xfreebird/utils/esemnbun-cli
 ```
 
-Installs `esemnbun` and `esemnbun-mcp` for Apple silicon and Intel Macs running macOS 15 or later. The archive is signed and notarized. No background service is enabled.
+Installs `esemnbun` for Apple silicon and Intel Macs running macOS 15 or later. The archive is signed and notarized. No background service is enabled.
 
 ## eSemnBun on Windows (Scoop)
 
@@ -17,7 +19,7 @@ scoop bucket add esemnbun https://github.com/xfreebird/homebrew-utils
 scoop install esemnbun/esemnbun-cli
 ```
 
-Installs the standalone x64 `esemnbun.exe`. Use `esemnbun mcp` for the MCP server.
+Installs the standalone x64 `esemnbun.exe`.
 
 [Linux, Chocolatey and other package instructions](https://esemnbun.md/packages/).
 

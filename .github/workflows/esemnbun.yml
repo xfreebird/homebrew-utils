@@ -38,7 +38,7 @@ jobs:
           brew tap xfreebird/utils "$GITHUB_WORKSPACE"
           brew install xfreebird/utils/esemnbun-cli
           brew test xfreebird/utils/esemnbun-cli
-          test -x "$(brew --prefix)/bin/esemnbun-mcp"
+          test ! -e "$(brew --prefix)/bin/esemnbun-mcp"
   scoop:
     needs: update
     runs-on: windows-latest
@@ -75,6 +75,6 @@ jobs:
             cp /package-test/esemnbun.repo /etc/yum.repos.d/
             dnf install -y esemnbun-cli
             esemnbun --version
-            test -x /usr/bin/esemnbun-mcp
+            test ! -e /usr/bin/esemnbun-mcp
             dnf remove -y esemnbun-cli
           '
