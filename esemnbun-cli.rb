@@ -1,9 +1,9 @@
 class EsemnbunCli < Formula
   desc "Sign and verify documents with a Moldovan electronic ID card"
   homepage "https://esemnbun.md"
-  url "https://esemnbun.md/packages/downloads/v0.2.26/esemnbun-0.2.26-macos-universal.tar.gz"
-  version "0.2.26"
-  sha256 "7102b2bf2c290afeae1837652759b922918195e288ab9011955ef380d371440c"
+  url "https://esemnbun.md/packages/downloads/v0.2.27/esemnbun-0.2.27-macos-universal.tar.gz"
+  version "0.2.27"
+  sha256 "08a6d98cbe083cfc8eb13e8b6dcb7f9d1be123e32f376584c566b5337887ab8d"
   license "MIT"
 
   depends_on :macos
