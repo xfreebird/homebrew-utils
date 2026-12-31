@@ -1,12 +1,12 @@
 {
-  "version": "0.2.27",
+  "version": "0.2.28",
   "description": "eSemnBun card reader CLI",
   "homepage": "https://esemnbun.md",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://esemnbun.md/packages/downloads/v0.2.27/esemnbun-cli-0.2.27-windows-x64.zip",
-      "hash": "da26957b922e1696c455e8e8771d4b2484c3b43512dbbb23fd0bb46c21bac61a"
+      "url": "https://esemnbun.md/packages/downloads/v0.2.28/esemnbun-cli-0.2.28-windows-x64.zip",
+      "hash": "b3cbc56eece4e5861d3f4d11f9e975fa396ebc6da5b96ffb2f3caf99ff8bcd74"
     }
   },
   "bin": "esemnbun.exe",
